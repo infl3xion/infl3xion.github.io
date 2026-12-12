@@ -1,0 +1,42 @@
+[
+ {
+  "id": "ecc256_logical",
+  "target": "ECC-256",
+  "measure": "Logical qubits needed",
+  "value": 1200,
+  "as_of": "2026-03",
+  "detail": "<1,200 logical qubits, ~90M Toffoli gates; <500k physical qubits; minutes",
+  "source": "Babbush, Gidney, Boneh et al., arXiv 2603.28846",
+  "url": "https://arxiv.org/abs/2603.28846"
+ },
+ {
+  "id": "ecc256_physical",
+  "target": "ECC-256",
+  "measure": "Physical qubits needed",
+  "value": 500000,
+  "as_of": "2026-03",
+  "detail": "Assumes 0.1% physical error, planar connectivity",
+  "source": "arXiv 2603.28846",
+  "url": "https://arxiv.org/abs/2603.28846"
+ },
+ {
+  "id": "rsa2048_physical",
+  "target": "RSA-2048",
+  "measure": "Physical qubits needed",
+  "value": 1000000,
+  "as_of": "2025-05",
+  "detail": "<1M noisy qubits, <1 week; 0.1% gate error, 1 \u00b5s cycle",
+  "source": "Gidney, arXiv 2505.15917",
+  "url": "https://arxiv.org/abs/2505.15917"
+ },
+ {
+  "id": "rsa2048_logical",
+  "target": "RSA-2048",
+  "measure": "Logical qubits needed",
+  "value": 1399,
+  "as_of": "2025-05",
+  "detail": "1,399 logical qubits (Table 5; up to ~1,537 with overhead), ~6.5 billion Toffoli gates, under 1 week",
+  "source": "Gidney, arXiv 2505.15917",
+  "url": "https://arxiv.org/pdf/2505.15917"
+ }
+]

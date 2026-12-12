@@ -1,0 +1,26 @@
+[
+ {
+  "org": "Microsoft",
+  "approach": "Topological"
+ },
+ {
+  "org": "PsiQuantum",
+  "approach": "Photonic"
+ },
+ {
+  "org": "IBM",
+  "approach": "Superconducting"
+ },
+ {
+  "org": "IonQ",
+  "approach": "Trapped ion"
+ },
+ {
+  "org": "Atom Computing",
+  "approach": "Neutral atom"
+ },
+ {
+  "org": "Diraq",
+  "approach": "Silicon spin"
+ }
+]

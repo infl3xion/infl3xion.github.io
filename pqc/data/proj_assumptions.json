@@ -1,0 +1,23 @@
+[
+ {
+  "scenario": "Fast",
+  "doubling_months": 12,
+  "base_logical": 8,
+  "base_date": "2026-12",
+  "basis": "Doubling yearly; roughly what vendor roadmaps imply"
+ },
+ {
+  "scenario": "Central",
+  "doubling_months": 18,
+  "base_logical": 8,
+  "base_date": "2026-12",
+  "basis": "Doubling every 18 months; illustrative middle case"
+ },
+ {
+  "scenario": "Slow",
+  "doubling_months": 36,
+  "base_logical": 8,
+  "base_date": "2026-12",
+  "basis": "Doubling every 3 years; engineering setbacks"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "key": "web",
+  "use_case": "Web browsing (TLS key exchange)",
+  "protects": "Encryption",
+  "standard": "ML-KEM (FIPS 203, Aug 2024)",
+  "protocol": "RFC 10024 hybrid, Aug 2026",
+  "products": "On by default: Chrome/Edge 131+, Firefox 132+, Safari 26, OpenSSL 3.5, Go 1.24, Node 24, rustls, NGINX/Caddy",
+  "deployment": "71% of human HTTPS requests to Cloudflare (Oct 2026), up from 52% in Dec 2025",
+  "status": "Ready",
+  "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/",
+  "url2": "https://radar.cloudflare.com/post-quantum"
+ },
+ {
+  "key": "pki",
+  "use_case": "Website certificates (TLS authentication)",
+  "protects": "Signatures",
+  "standard": "ML-DSA (FIPS 204)",
+  "protocol": "ML-DSA in X.509 (RFC 9881); Merkle Tree Certificates in IETF drafting",
+  "products": "No browser trusts PQ certificates; Chrome plans a PQ root store for Q3 2027",
+  "deployment": "0% of public web certificates",
+  "status": "Not ready",
+  "url": "https://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html",
+  "url2": "https://www.rfc-editor.org/info/rfc9881"
+ },
+ {
+  "key": "ssh",
+  "use_case": "Remote administration (SSH)",
+  "protects": "Encryption",
+  "standard": "ML-KEM",
+  "protocol": "mlkem768x25519 (OpenSSH)",
+  "products": "Default in OpenSSH 10.0 (Apr 2025) and macOS 26; OpenSSH 10.1 warns on non-PQ",
+  "deployment": "Not measured publicly",
+  "status": "Ready",
+  "url": "https://www.openssh.org/pq.html",
+  "url2": "https://support.apple.com/guide/security/secc7c82e533/web"
+ },
+ {
+  "key": "msg",
+  "use_case": "Secure messaging",
+  "protects": "Encryption",
+  "standard": "ML-KEM",
+  "protocol": "iMessage PQ3; Signal PQXDH + SPQR",
+  "products": "iMessage since iOS 17.4 (2024); Signal rolling out SPQR from Oct 2025",
+  "deployment": "Default for these apps' users",
+  "status": "Ready",
+  "url": "https://signal.org/blog/spqr/",
+  "url2": "https://support.apple.com/guide/security/secc7c82e533/web"
+ },
+ {
+  "key": "vpn",
+  "use_case": "VPN (IPsec/IKEv2)",
+  "protects": "Encryption",
+  "standard": "ML-KEM",
+  "protocol": "IETF draft (-09, Jul 2026), not yet an RFC",
+  "products": "Apple OS 26 native IKEv2 client; other vendors not surveyed",
+  "deployment": "Not measured",
+  "status": "Partial",
+  "url": "https://www.ietf.org/archive/id/draft-ietf-ipsecme-ikev2-mlkem-09.html",
+  "url2": "https://support.apple.com/guide/security/secc7c82e533/web"
+ },
+ {
+  "key": "email",
+  "use_case": "Encrypted email",
+  "protects": "Both",
+  "standard": "ML-KEM, ML-DSA",
+  "protocol": "OpenPGP PQC (RFC 9980, Jun 2026); S/MIME status not confirmed",
+  "products": "Client support not confirmed",
+  "deployment": "Not measured",
+  "status": "Not ready",
+  "url": "https://datatracker.ietf.org/doc/rfc9980/",
+  "url2": ""
+ },
+ {
+  "key": "signing",
+  "use_case": "Code and firmware signing",
+  "protects": "Signatures",
+  "standard": "ML-DSA, SLH-DSA (FIPS 204/205)",
+  "protocol": "ML-DSA in X.509 (RFC 9881)",
+  "products": "AWS KMS ML-DSA (Jun 2025); Windows 11 / Server 2025 ML-DSA APIs (Nov 2025)",
+  "deployment": "Not measured; NSA wants PQ-only signing by 2030",
+  "status": "Partial",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2025/06/aws-kms-post-quantum-ml-dsa-digital-signatures",
+  "url2": "https://techcommunity.microsoft.com/t5/microsoft-security-community/post-quantum-cryptography-apis-now-generally-available-on/ba-p/4469093"
+ },
+ {
+  "key": "hsm",
+  "use_case": "Hardware key storage (HSMs)",
+  "protects": "Both",
+  "standard": "ML-KEM, ML-DSA, SLH-DSA",
+  "protocol": "\u2014",
+  "products": "Entrust nShield: algorithms CAVP-validated (Sep 2025); FIPS 140-3 module validation pending",
+  "deployment": "Not measured",
+  "status": "Partial",
+  "url": "https://www.businesswire.com/news/home/20250910020412/en/Entrust-nShield-HSMs-Post-Quantum-Cryptography-Algorithms-Achieve-Validation-from-the-NIST-Cryptographic-Algorithm-Validation-Program",
+  "url2": ""
+ },
+ {
+  "key": "os",
+  "use_case": "Operating systems and enterprise TLS",
+  "protects": "Both",
+  "standard": "ML-KEM, ML-DSA",
+  "protocol": "RFC 10024",
+  "products": "Windows ML-KEM/ML-DSA APIs GA (Nov 2025) but Windows TLS (SChannel) hybrid not yet; Java hybrid TLS default from Java 27; Microsoft targets 2029",
+  "deployment": "Not measured",
+  "status": "Partial",
+  "url": "https://techcommunity.microsoft.com/t5/microsoft-security-community/post-quantum-cryptography-apis-now-generally-available-on/ba-p/4469093",
+  "url2": "https://openjdk.org/jeps/527"
+ }
+]

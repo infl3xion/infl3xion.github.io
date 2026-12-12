@@ -1,0 +1,20 @@
+[
+ {
+  "horizon": "Within 10 years",
+  "low": 28,
+  "high": 49,
+  "label": "Quite possible",
+  "as_of": "2026-03",
+  "source": "Global Risk Institute, Quantum Threat Timeline Report",
+  "url": "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/"
+ },
+ {
+  "horizon": "Within 15 years",
+  "low": 51,
+  "high": 70,
+  "label": "Likely",
+  "as_of": "2026-03",
+  "source": "Global Risk Institute, Quantum Threat Timeline Report",
+  "url": "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/"
+ }
+]

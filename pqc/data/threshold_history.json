@@ -1,0 +1,47 @@
+[
+ {
+  "key": "e17",
+  "target": "ECC-256",
+  "date": "2017-06",
+  "logical": 2330,
+  "who": "Roetteler, Naehrig, Svore, Lauter (Microsoft)",
+  "note": "Upper bound, 9n + 2log2(n) + 10",
+  "url": "https://arxiv.org/abs/1706.06752"
+ },
+ {
+  "key": "e20",
+  "target": "ECC-256",
+  "date": "2020-01",
+  "logical": 2124,
+  "who": "H\u00e4ner et al. (Microsoft)",
+  "note": "Minimal-width circuit",
+  "url": "https://arxiv.org/abs/2001.09580"
+ },
+ {
+  "key": "e26",
+  "target": "ECC-256",
+  "date": "2026-03",
+  "logical": 1200,
+  "who": "Babbush, Gidney, Boneh et al. (Google)",
+  "note": "Fewer than 1,200 logical qubits, 90M Toffoli gates",
+  "url": "https://arxiv.org/abs/2603.28846"
+ },
+ {
+  "key": "r19",
+  "target": "RSA-2048",
+  "date": "2019-05",
+  "logical": 6189,
+  "who": "Gidney & Eker\u00e5",
+  "note": "3n + 0.002 n lg n logical qubits; 8 hours",
+  "url": "https://arxiv.org/abs/1905.09749"
+ },
+ {
+  "key": "r25",
+  "target": "RSA-2048",
+  "date": "2025-05",
+  "logical": 1399,
+  "who": "Gidney",
+  "note": "1,399 logical (Table 5); ~1,537 with overhead; under 1 week",
+  "url": "https://arxiv.org/pdf/2505.15917"
+ }
+]

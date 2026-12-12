@@ -1,0 +1,62 @@
+[
+ {
+  "key": "logical",
+  "dimension": "Logical (error-corrected) qubits",
+  "needed": "~1,200 (ECC-256) \u00b7 1,399 (RSA-2048)",
+  "best": "8, with real-time decoding and a full logical gate set (distance 3). Strictest case, below threshold with no discarded runs: 1",
+  "who": "Quantinuum, Dec 2026; Google, Aug 2024",
+  "gap": "~150\u2013175\u00d7 short",
+  "status": "Very far",
+  "note": "The 48 reported in Feb 2026 relied on discarding failed runs, so it is not counted.",
+  "url": "https://arxiv.org/abs/2603.28846",
+  "url2": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"
+ },
+ {
+  "key": "physical",
+  "dimension": "Physical qubits",
+  "needed": "<500,000 (ECC-256) \u00b7 <1 million (RSA-2048)",
+  "best": "1,121 in a gate-based processor; 6,100 atoms held in an array (not yet entangled)",
+  "who": "IBM Condor, Dec 2023; Caltech, Sep 2025",
+  "gap": "~450\u00d7 short",
+  "status": "Far",
+  "note": "Both estimates assume a planar superconducting design.",
+  "url": "https://arxiv.org/abs/2505.15917",
+  "url2": "https://www.ibm.com/quantum/blog/quantum-roadmap-2033"
+ },
+ {
+  "key": "phys_error",
+  "dimension": "Physical two-qubit error rate",
+  "needed": "\u22640.1% (assumed by both estimates)",
+  "best": "0.079% (99.921% accuracy) on 98 qubits",
+  "who": "Quantinuum Helios, Nov 2025",
+  "gap": "Met at small scale",
+  "status": "Met",
+  "note": "Not yet shown at hundreds of thousands of qubits.",
+  "url": "https://arxiv.org/abs/2505.15917",
+  "url2": "https://www.quantinuum.com/blog/introducing-helios-the-most-accurate-quantum-computer-in-the-world"
+ },
+ {
+  "key": "logical_error",
+  "dimension": "Logical error rate",
+  "needed": "Below ~1 in 100 million per operation (ECC, ~90M gates) to ~1 in 6.5 billion (RSA)",
+  "best": "~5 errors per million operations (99.9995%)",
+  "who": "Quantinuum Helios, Oct 2026",
+  "gap": "~500\u00d7 (ECC) to ~30,000\u00d7 (RSA) short (derived)",
+  "status": "Very far",
+  "note": "Release doesn't say which operation or how many logical qubits; Google's best was 0.143% per cycle (2024). Needed rate derived by Claude as 1 \u00f7 gate count.",
+  "url": "https://arxiv.org/pdf/2505.15917",
+  "url2": "https://hpcwire.com/off-the-wire/quantinuum-reports-99-9995-logical-fidelity-on-helios-quantum-computer"
+ },
+ {
+  "key": "runtime",
+  "dimension": "Sustained error-corrected run",
+  "needed": "Minutes (ECC-256) to ~1 week (RSA-2048), with real-time decoding",
+  "best": "No algorithm-length error-corrected run published that I could find",
+  "who": "\u2014",
+  "gap": "Not demonstrated",
+  "status": "Very far",
+  "note": "",
+  "url": "https://arxiv.org/abs/2603.28846",
+  "url2": ""
+ }
+]

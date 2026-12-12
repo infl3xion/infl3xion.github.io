@@ -1,0 +1,92 @@
+[
+ {
+  "key": "g1",
+  "date": "2023-02",
+  "logical": 1,
+  "kind": "Weaker demo",
+  "who": "Google",
+  "note": "Distance 5 beat distance 3 (1.04x); not yet below threshold; decoded afterwards",
+  "url": "https://research.google/blog/suppressing-quantum-errors-by-scaling-a-surface-code-logical-qubit/"
+ },
+ {
+  "key": "g2",
+  "date": "2023-12",
+  "logical": 48,
+  "kind": "Weaker demo",
+  "who": "Harvard / QuEra",
+  "note": "Up to 48 logical qubits; relied substantially on error detection and post-selection",
+  "url": "https://otd.harvard.edu/news/researchers-create-first-logical-quantum-processor"
+ },
+ {
+  "key": "g3",
+  "date": "2024-08",
+  "logical": 1,
+  "kind": "Meets stricter bar",
+  "who": "Google",
+  "note": "One logical qubit (memory) below threshold, distance 7, real-time decoding at distance 5, no post-selection; no logical gates",
+  "url": "https://arxiv.org/abs/2408.13687"
+ },
+ {
+  "key": "g4",
+  "date": "2026-02",
+  "logical": 48,
+  "kind": "Weaker demo",
+  "who": "Quantinuum Helios",
+  "note": "48 error-corrected (94 error-detected), distance 4; kept only 25\u201362% of runs (as low as 3%)",
+  "url": "https://arxiv.org/abs/2602.22211"
+ },
+ {
+  "key": "g5",
+  "date": "2026-12",
+  "logical": 8,
+  "kind": "Meets stricter bar",
+  "who": "Quantinuum Helios + NVIDIA",
+  "note": "8 logical qubits (distance 3) with real-time GPU decoding and a universal gate set incl. an encoded Toffoli; post-selection not mentioned",
+  "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"
+ },
+ {
+  "key": "v3",
+  "date": "2027-06",
+  "logical": 800,
+  "kind": "Vendor target",
+  "who": "IonQ",
+  "note": "800 logical qubits on 10,000 physical (company roadmap)",
+  "url": "https://ionq.com/roadmap"
+ },
+ {
+  "key": "v4",
+  "date": "2028-06",
+  "logical": 1600,
+  "kind": "Vendor target",
+  "who": "IonQ",
+  "note": "1,600 logical on 20,000 physical: would pass both thresholds (company roadmap)",
+  "url": "https://ionq.com/roadmap"
+ },
+ {
+  "key": "v1",
+  "date": "2029-06",
+  "logical": 200,
+  "kind": "Vendor target",
+  "who": "IBM Starling",
+  "note": "~200 logical qubits, 100M operations (roadmap)",
+  "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc"
+ },
+ {
+  "key": "v5",
+  "date": "2030-06",
+  "logical": 80000,
+  "kind": "Vendor target",
+  "who": "IonQ",
+  "note": "80,000 logical on 2M physical (company roadmap)",
+  "url": "https://ionq.com/roadmap"
+ },
+ {
+  "key": "v2",
+  "date": "2033-06",
+  "logical": 2000,
+  "kind": "Vendor target",
+  "who": "IBM Blue Jay",
+  "note": "Up to 2,000 qubits, 1B gates, 2033+ (IBM page does not say 'logical'; widely reported as logical)",
+  "url": "https://www.ibm.com/roadmaps/quantum/2033+"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "key": "m04",
+  "date": "2022-05",
+  "lane": "Standards & policy",
+  "milestone": "US NSM-10 sets federal migration goal",
+  "detail": "National Security Memorandum on quantum risk; 2035 migration target",
+  "url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/3020175/president-biden-signs-memo-to-combat-quantum-computing-threat"
+ },
+ {
+  "key": "m05",
+  "date": "2022-07",
+  "lane": "Standards & policy",
+  "milestone": "NIST picks first PQC algorithms",
+  "detail": "Kyber, Dilithium, Falcon, SPHINCS+",
+  "url": "https://www.nist.gov/news-events/news/2022/07/pqc-standardization-process-announcing-four-candidates-be-standardized-plus"
+ },
+ {
+  "key": "m06",
+  "date": "2022-09",
+  "lane": "Standards & policy",
+  "milestone": "NSA publishes CNSA 2.0",
+  "detail": "PQC requirements and timetable for national security systems",
+  "url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/3148990/nsa-releases-future-quantum-resistant-qr-algorithm-requirements-for-national-se/"
+ },
+ {
+  "key": "m07",
+  "date": "2023-02",
+  "lane": "Hardware",
+  "milestone": "Bigger error-correcting code beats smaller",
+  "detail": "Google: distance-5 logical error 2.914% vs 3.028% at distance 3 \u2014 first time",
+  "url": "https://research.google/blog/suppressing-quantum-errors-by-scaling-a-surface-code-logical-qubit/"
+ },
+ {
+  "key": "m08",
+  "date": "2023-12",
+  "lane": "Hardware",
+  "milestone": "Up to 48 logical qubits (neutral atoms)",
+  "detail": "Harvard, QuEra, MIT, NIST/UMD; Nature. Method differs from later results",
+  "url": "https://otd.harvard.edu/news/researchers-create-first-logical-quantum-processor"
+ },
+ {
+  "key": "m09",
+  "date": "2024-03",
+  "lane": "Adoption",
+  "milestone": "~2% of TLS 1.3 to Cloudflare is post-quantum",
+  "detail": "Chrome had enabled it for 10% of users",
+  "url": "https://blog.cloudflare.com/pq-2024"
+ },
+ {
+  "key": "m10",
+  "date": "2024-03",
+  "lane": "Adoption",
+  "milestone": "iMessage PQ3",
+  "detail": "Post-quantum messaging from iOS 17.4",
+  "url": "https://support.apple.com/guide/security/secc7c82e533/web"
+ },
+ {
+  "key": "m11",
+  "date": "2024-08",
+  "lane": "Standards & policy",
+  "milestone": "FIPS 203, 204, 205 final",
+  "detail": "ML-KEM, ML-DSA, SLH-DSA become standards",
+  "url": "https://csrc.nist.gov/Projects/post-quantum-cryptography/news"
+ },
+ {
+  "key": "m12",
+  "date": "2024-12",
+  "lane": "Hardware",
+  "milestone": "Error correction below threshold",
+  "detail": "Google: 0.143% logical error per cycle at distance 7; errors fall 2.14x per step (Nature)",
+  "url": "https://arxiv.org/abs/2408.13687"
+ },
+ {
+  "key": "m13",
+  "date": "2025-03",
+  "lane": "Standards & policy",
+  "milestone": "UK NCSC sets 2028/2031/2035 milestones",
+  "detail": "Migration timeline for UK organisations",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "key": "m14",
+  "date": "2025-03",
+  "lane": "Standards & policy",
+  "milestone": "NIST selects HQC as backup KEM",
+  "detail": "Fifth algorithm",
+  "url": "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"
+ },
+ {
+  "key": "m15",
+  "date": "2025-04",
+  "lane": "Adoption",
+  "milestone": "OpenSSH 10 defaults to ML-KEM hybrid",
+  "detail": "SSH key exchange post-quantum by default",
+  "url": "https://www.openssh.org/pq.html"
+ },
+ {
+  "key": "m16",
+  "date": "2025-05",
+  "lane": "Attack cost",
+  "milestone": "RSA-2048 estimate: under 1M qubits, under 1 week",
+  "detail": "Gidney (Google)",
+  "url": "https://arxiv.org/abs/2505.15917"
+ },
+ {
+  "key": "m17",
+  "date": "2025-11",
+  "lane": "Hardware",
+  "milestone": "Quantinuum Helios: 98 qubits, 99.921% gates",
+  "detail": "Most accurate two-qubit gates reported",
+  "url": "https://www.quantinuum.com/blog/introducing-helios-the-most-accurate-quantum-computer-in-the-world"
+ },
+ {
+  "key": "m18",
+  "date": "2026-01",
+  "lane": "Adoption",
+  "milestone": "Apple OS 26: PQ TLS, VPN, SSH by default",
+  "detail": "Published in Apple Platform Security guide",
+  "url": "https://support.apple.com/guide/security/secc7c82e533/web"
+ },
+ {
+  "key": "m19",
+  "date": "2026-02",
+  "lane": "Hardware",
+  "milestone": "48 logical qubits, with discarded runs",
+  "detail": "Quantinuum Helios; 94 error-detected; partly postselected",
+  "url": "https://arxiv.org/abs/2602.22211"
+ },
+ {
+  "key": "m20",
+  "date": "2026-02",
+  "lane": "Adoption",
+  "milestone": "Chrome plans quantum-safe certificates",
+  "detail": "Merkle Tree Certificates; PQ root store targeted Q3 2027",
+  "url": "https://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html"
+ },
+ {
+  "key": "m21",
+  "date": "2026-03",
+  "lane": "Attack cost",
+  "milestone": "ECC-256 estimate: under 500k qubits, minutes",
+  "detail": "Google: ~1,200 logical qubits; ~20x fewer physical qubits than before",
+  "url": "https://arxiv.org/abs/2603.28846"
+ },
+ {
+  "key": "m22",
+  "date": "2026-06",
+  "lane": "Standards & policy",
+  "milestone": "US EO 14412",
+  "detail": "Federal PQ key exchange by 2030, signatures by 2031",
+  "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
+ },
+ {
+  "key": "m23",
+  "date": "2026-06",
+  "lane": "Adoption",
+  "milestone": "Microsoft brings PQC target forward to 2029",
+  "detail": "Citing a shifted risk horizon",
+  "url": "https://microsoft.com/en-us/security/blog/2026/06/30/microsoft-advances-quantum-safe-security-as-the-risk-timeline-shifts"
+ },
+ {
+  "key": "m24",
+  "date": "2026-08",
+  "lane": "Standards & policy",
+  "milestone": "TLS hybrid key exchange becomes RFC 10024",
+  "detail": "X25519MLKEM768 standardised at IETF",
+  "url": "https://datatracker.ietf.org/doc/rfc10024/"
+ },
+ {
+  "key": "m25",
+  "date": "2026-10",
+  "lane": "Hardware",
+  "milestone": "DARPA QBI: 6 teams in final stage",
+  "detail": "Testing utility-scale feasibility by 2033",
+  "url": "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage"
+ },
+ {
+  "key": "m26",
+  "date": "2026-10",
+  "lane": "Hardware",
+  "milestone": "Magic-state fidelity 99.99%",
+  "detail": "Google, Science; ~40x fewer errors",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/"
+ },
+ {
+  "key": "m27",
+  "date": "2026-10",
+  "lane": "Standards & policy",
+  "milestone": "NIST IR 8547 final",
+  "detail": "RSA/ECC deprecated after 2030, disallowed after 2035",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+ },
+ {
+  "key": "m28",
+  "date": "2025-12",
+  "lane": "Adoption",
+  "milestone": "52% of human web traffic to Cloudflare is PQ",
+  "detail": "Up from 29% at the start of 2025",
+  "url": "https://blog.cloudflare.com/radar-2025-year-in-review/"
+ },
+ {
+  "key": "m29",
+  "date": "2025-10",
+  "lane": "Adoption",
+  "milestone": "Signal adds post-quantum ratchet (SPQR)",
+  "detail": "Rolling out to all users",
+  "url": "https://signal.org/blog/spqr/"
+ },
+ {
+  "key": "m30",
+  "date": "2026-06",
+  "lane": "Standards & policy",
+  "milestone": "OpenPGP post-quantum RFC 9980",
+  "detail": "PQC for encrypted email and signing",
+  "url": "https://datatracker.ietf.org/doc/rfc9980/"
+ },
+ {
+  "key": "m31",
+  "date": "2026-10",
+  "lane": "Adoption",
+  "milestone": "71% of human web traffic to Cloudflare is PQ",
+  "detail": "Cloudflare Radar post-quantum adoption",
+  "url": "https://radar.cloudflare.com/post-quantum"
+ },
+ {
+  "key": "m32",
+  "date": "2026-10",
+  "lane": "Hardware",
+  "milestone": "Logical fidelity 99.9995% on Helios",
+  "detail": "~5 errors per million operations; errors fell ~12x per code-distance step",
+  "url": "https://hpcwire.com/off-the-wire/quantinuum-reports-99-9995-logical-fidelity-on-helios-quantum-computer"
+ },
+ {
+  "key": "m33",
+  "date": "2026-12",
+  "lane": "Hardware",
+  "milestone": "8 logical qubits, real-time decoding, universal gates",
+  "detail": "Quantinuum + NVIDIA; encoded Toffoli; distance 3",
+  "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"
+ }
+]

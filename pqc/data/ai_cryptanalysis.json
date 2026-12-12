@@ -1,0 +1,64 @@
+[
+ {
+  "key": "side_channel",
+  "area": "Side-channel attacks",
+  "shown": "Neural networks recover AES keys from power measurements of protected (masked) chips, given physical access. Public benchmark from France's ANSSI.",
+  "status": "Demonstrated",
+  "breaks_math": "No. Attacks the device, and applies to PQC too",
+  "date": "2018-01",
+  "source": "Prouff et al. (ANSSI), ASCAD, 2018-2020",
+  "url": "https://eprint.iacr.org/2018/053"
+ },
+ {
+  "key": "bugs",
+  "area": "Bugs in crypto software",
+  "shown": "AI tools found 12 new OpenSSL vulnerabilities in one release (one rated High, possible remote code execution). Google's AI fuzzing found a ~20-year-old OpenSSL bug in 2024.",
+  "status": "Demonstrated",
+  "breaks_math": "No. Implementation flaws; the same tools help defenders patch",
+  "date": "2026-01",
+  "source": "AISLE / OpenSSL, Jan 2026; Google, Nov 2024",
+  "url": "https://www.globenewswire.com/news-release/2026/01/27/3226775/0/en/AISLE-Researchers-Identify-12-New-Security-Vulnerabilities-in-OpenSSL-Using-AI-Driven-Discovery.html",
+  "url2": "https://security.googleblog.com/2024/11/leveling-up-fuzzing-finding-more.html"
+ },
+ {
+  "key": "reduced",
+  "area": "Weakened toy ciphers",
+  "shown": "Deep learning beat classical methods against a cut-down version of the small Speck cipher (11 rounds, 32-bit blocks), lowering its remaining security to ~38 bits.",
+  "status": "Demonstrated (toy targets only)",
+  "breaks_math": "No. Nothing comparable shown for full AES",
+  "date": "2019-08",
+  "source": "Gohr, CRYPTO 2019",
+  "url": "https://eprint.iacr.org/2019/037"
+ },
+ {
+  "key": "lattice_ml",
+  "area": "Machine learning vs lattice problems",
+  "shown": "Transformer models recover secrets from small or deliberately weakened (sparse-secret) lattice problems.",
+  "status": "Research (weak parameters only)",
+  "breaks_math": "No. Not shown against standard ML-KEM or ML-DSA settings",
+  "date": "2022-07",
+  "source": "Meta AI, SALSA, 2022-2024",
+  "url": "https://arxiv.org/abs/2207.04785"
+ },
+ {
+  "key": "ai_math",
+  "area": "AI-discovered attack maths",
+  "shown": "An internal Claude research model found a new quantum attack on the lattice problems behind ML-KEM and ML-DSA. Reviewers called its cost \"galactic\" (far above 2^1000 operations for the smallest settings) and found no classical improvement.",
+  "status": "Theoretical",
+  "breaks_math": "No, not at real key sizes. Reviewers warn it may improve; NCSC and CIRG say keep migrating",
+  "date": "2026-11",
+  "source": "CIRG statement, 30 Nov 2026",
+  "url": "https://cirg.org/statements/1/",
+  "url2": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat"
+ },
+ {
+  "key": "rsa_ai",
+  "area": "AI breaking RSA, ECC or AES mathematically",
+  "shown": "No published evidence. A Dec 2026 rumour that an AI lab had broken RSA-2048 did not match the disclosed research, which did not involve RSA.",
+  "status": "No evidence",
+  "breaks_math": "No evidence",
+  "date": "2026-12",
+  "source": "SecurityWeek, Dec 2026",
+  "url": "https://securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc"
+ }
+]

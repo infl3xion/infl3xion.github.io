@@ -1,0 +1,72 @@
+[
+ {
+  "key": "ecc256",
+  "algorithm": "Elliptic curve, 256-bit (P-256, X25519, Ed25519, secp256k1)",
+  "used_for": "TLS key exchange, signatures, SSH, messaging, cryptocurrencies",
+  "attack": "Shor",
+  "logical_needed": 1200,
+  "verdict": "Would be broken by a CRQC; the easiest target",
+  "source": "Google, Mar 2026",
+  "url": "https://arxiv.org/abs/2603.28846"
+ },
+ {
+  "key": "ecc384",
+  "algorithm": "Elliptic curve, 384-bit (P-384)",
+  "used_for": "Government (CNSA 1.0) TLS and signatures",
+  "attack": "Shor",
+  "logical_needed": 3484,
+  "verdict": "Would be broken; only ~3x harder (2017 upper bound, older method)",
+  "source": "Roetteler et al., Jun 2017",
+  "url": "https://arxiv.org/abs/1706.06752"
+ },
+ {
+  "key": "rsa2048",
+  "algorithm": "RSA-2048",
+  "used_for": "Certificates, signatures, older key exchange",
+  "attack": "Shor",
+  "logical_needed": 1399,
+  "verdict": "Would be broken; needs ~70x more gates than ECC-256 (about a week)",
+  "source": "Gidney, May 2025",
+  "url": "https://arxiv.org/pdf/2505.15917"
+ },
+ {
+  "key": "rsa3072",
+  "algorithm": "RSA-3072",
+  "used_for": "Higher-assurance certificates and signatures",
+  "attack": "Shor",
+  "logical_needed": 2043,
+  "verdict": "Would be broken; bigger keys add qubits only roughly in proportion",
+  "source": "Gidney, May 2025 (Table 5)",
+  "url": "https://arxiv.org/pdf/2505.15917"
+ },
+ {
+  "key": "rsa4096",
+  "algorithm": "RSA-4096",
+  "used_for": "Root CAs, code signing",
+  "attack": "Shor",
+  "logical_needed": 2692,
+  "verdict": "Would be broken; buys time, not safety",
+  "source": "Gidney, May 2025 (Table 5)",
+  "url": "https://arxiv.org/pdf/2505.15917"
+ },
+ {
+  "key": "ffdh",
+  "algorithm": "Finite-field Diffie-Hellman (and MQV)",
+  "used_for": "Older TLS, IPsec/VPN key exchange",
+  "attack": "Shor",
+  "logical_needed": null,
+  "verdict": "Would be broken; NIST lists it as quantum-vulnerable (no separate estimate tracked here)",
+  "source": "NIST IR 8547, Oct 2026",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+ },
+ {
+  "key": "aes",
+  "algorithm": "AES-128/192/256, SHA-256 and other symmetric crypto",
+  "used_for": "Bulk data encryption, hashing",
+  "attack": "Grover (at most a square-root speed-up)",
+  "logical_needed": null,
+  "verdict": "Stays safe; NIST says no replacement needed at 128-bit security or above",
+  "source": "NIST IR 8547, Oct 2026",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+ }
+]

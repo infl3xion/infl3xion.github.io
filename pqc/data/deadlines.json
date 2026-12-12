@@ -1,0 +1,72 @@
+[
+ {
+  "key": "d1",
+  "year": 2027,
+  "authority": "NSA CNSA 2.0",
+  "milestone": "New national security system purchases must support PQC (from 1 Jan); PQ signing and networking preferred",
+  "url": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF"
+ },
+ {
+  "key": "d2",
+  "year": 2028,
+  "authority": "UK NCSC",
+  "milestone": "Discovery done and migration plan in place",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "key": "d11",
+  "year": 2030,
+  "authority": "NSA CNSA 2.0",
+  "milestone": "Software/firmware signing and networking equipment PQC-only",
+  "url": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF"
+ },
+ {
+  "key": "d3",
+  "year": 2030,
+  "authority": "US EO 14412",
+  "milestone": "High-value federal systems: PQ key exchange (31 Dec); contractors follow FIPS incl. PQC",
+  "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
+ },
+ {
+  "key": "d4",
+  "year": 2030,
+  "authority": "NIST IR 8547",
+  "milestone": "RSA and ECC deprecated after 2030",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+ },
+ {
+  "key": "d5",
+  "year": 2031,
+  "authority": "US EO 14412",
+  "milestone": "High-value federal systems: PQ signatures (31 Dec)",
+  "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
+ },
+ {
+  "key": "d6",
+  "year": 2031,
+  "authority": "UK NCSC",
+  "milestone": "Highest-priority migration complete",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "key": "d7",
+  "year": 2033,
+  "authority": "NSA CNSA 2.0",
+  "milestone": "Web, cloud and operating systems PQC-only; custom and legacy systems replaced",
+  "url": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF"
+ },
+ {
+  "key": "d10",
+  "year": 2035,
+  "authority": "UK NCSC",
+  "milestone": "Full migration complete",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "key": "d9",
+  "year": 2035,
+  "authority": "NIST IR 8547",
+  "milestone": "RSA and ECC disallowed (31 Dec)",
+  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+ }
+]
