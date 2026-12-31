@@ -24,10 +24,10 @@
   "algorithm": "RSA-2048",
   "used_for": "Certificates, signatures, older key exchange",
   "attack": "Shor",
-  "logical_needed": 1399,
-  "verdict": "Would be broken; needs ~70x more gates than ECC-256 (about a week)",
-  "source": "Gidney, May 2025",
-  "url": "https://arxiv.org/pdf/2505.15917"
+  "logical_needed": 1388,
+  "verdict": "Would be broken; needs ~60x more gates than ECC-256",
+  "source": "Alice & Bob, Dec 2026 (preprint)",
+  "url": "https://arxiv.org/abs/2612.28634"
  },
  {
   "key": "rsa3072",

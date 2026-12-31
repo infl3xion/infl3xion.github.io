@@ -28,7 +28,7 @@
   "date": "2023-02",
   "lane": "Hardware",
   "milestone": "Bigger error-correcting code beats smaller",
-  "detail": "Google: distance-5 logical error 2.914% vs 3.028% at distance 3 \u2014 first time",
+  "detail": "Google: distance-5 logical error 2.914% vs 3.028% at distance 3 — first time",
   "url": "https://research.google/blog/suppressing-quantum-errors-by-scaling-a-surface-code-logical-qubit/"
  },
  {
@@ -238,5 +238,21 @@
   "milestone": "8 logical qubits, real-time decoding, universal gates",
   "detail": "Quantinuum + NVIDIA; encoded Toffoli; distance 3",
   "url": "https://www.quantinuum.com/blog/quantinuum-demonstrates-real-time-decoding-with-universal-logic"
+ },
+ {
+  "key": "m34",
+  "date": "2026-12",
+  "lane": "Adoption",
+  "milestone": "~73% of human HTTPS to Cloudflare is post-quantum",
+  "detail": "Cloudflare Radar Year in Review, 16 Dec 2026",
+  "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+ },
+ {
+  "key": "m35",
+  "date": "2026-12",
+  "lane": "Attack cost",
+  "milestone": "RSA-2048 estimate: 1,388 logical qubits",
+  "detail": "Alice & Bob with Joux, preprint, 17 Dec 2026",
+  "url": "https://arxiv.org/abs/2612.28634"
  }
 ]

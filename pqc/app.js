@@ -173,7 +173,7 @@ document.querySelectorAll('#context').forEach((d) => d.addEventListener('toggle'
     const y = d3.scaleLog().domain([0.8, 150000]).range([H - m.b, m.t]).clamp(true);
     const today = 2026 + 11 / 12;
     const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
-      .attr('aria-label', 'Projection of error-corrected logical qubits from 2017 to 2050 on a log scale. Logical qubits needed to break RSA-2048 fell from 6,189 (2019) to 1,399 (2025), and for ECC-256 from 2,330 (2017) to 1,200 (2026). Demonstrations meeting a stricter bar (no discarded runs, real-time decoding) reach 8 by Dec 2026; weaker demos reach 48. Growth scenarios reach the qubit count needed between about 2034 and 2049.');
+      .attr('aria-label', 'Projection of error-corrected logical qubits from 2017 to 2050 on a log scale. Logical qubits needed to break RSA-2048 fell from 6,189 (2019) to 1,388 (2026), and for ECC-256 from 2,330 (2017) to 1,200 (2026). Demonstrations meeting a stricter bar (no discarded runs, real-time decoding) reach 8 by Dec 2026; weaker demos reach 48. Growth scenarios reach the qubit count needed between about 2034 and 2049.');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`)
       .call(d3.axisBottom(x).ticks(W < 480 ? 4 : 7).tickFormat(d3.format('d')).tickSize(0)).call((g) => axisStyle(g, H - m.b - m.t));
     svg.append('g').attr('transform', `translate(${m.l},0)`)

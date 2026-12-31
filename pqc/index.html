@@ -69,7 +69,7 @@ a{color:inherit}
 <div class="qd">
   <header id="top">
     <h1>Quantum threat tracker</h1>
-    <p class="qd-sub" data-read lang="en">Two questions: how close is quantum hardware to a machine that can break today's public-key encryption (RSA and elliptic curve), and how much real defence is in place? Data checked 11 Dec 2026.</p>
+    <p class="qd-sub" data-read lang="en">Two questions: how close is quantum hardware to a machine that can break today's public-key encryption (RSA and elliptic curve), and how much real defence is in place? Data checked 1 Jan 2027.</p>
   </header>
 
   <section id="answers" class="qd-grid2">
@@ -94,7 +94,7 @@ a{color:inherit}
             <tbody data-draw="gapRows"></tbody>
           </table>
         </div>
-        <p class="qd-muted" style="margin-top:var(--cds-gap-sm)">Requirements come from the latest published attack estimates: Google, Mar 2026 (ECC-256) and Gidney, May 2025 (RSA-2048). Point at a row's links for sources.</p>
+        <p class="qd-muted" style="margin-top:var(--cds-gap-sm)">Requirements come from the latest published attack estimates: Google, Mar 2026 (ECC-256) and Alice &amp; Bob, Dec 2026 (RSA-2048, preprint). Point at a row's links for sources.</p>
       </div>
 
       <div class="qd-card" id="projection" data-embeddable>
@@ -120,7 +120,7 @@ a{color:inherit}
           <ul class="qd-caveats" data-read lang="en">
             <li><b>There is barely a trend to extrapolate.</b> Demos that correct errors in real time with no discarded runs went from 1 logical qubit (Google, Aug 2024) to 8 (Quantinuum, Dec 2026): two points. The growth rates are assumptions anchored to roadmaps, not a fitted line. A longer history doesn't help here: physical qubit counts go back further, but they don't translate cleanly into logical qubits.</li>
             <li><b>Progress may not be steady.</b> Programmes slip, stall or get cancelled. Vendor targets are company claims that DARPA is still testing. IonQ's roadmap, for example, would pass both thresholds by 2028.</li>
-            <li><b>Progress may not be linear.</b> New codes, modular links or algorithm improvements can cause sudden jumps. The thresholds have kept falling: RSA-2048 went from 6,189 to 1,399 logical qubits between 2019 and 2025, and ECC-256 from 2,330 to 1,200 between 2017 and 2026. If that continues, the crossings come earlier.</li>
+            <li><b>Progress may not be linear.</b> New codes, modular links or algorithm improvements can cause sudden jumps. The thresholds have kept falling: RSA-2048 went from 6,189 to 1,388 logical qubits between 2019 and 2026, and ECC-256 from 2,330 to 1,200 between 2017 and 2026. If that continues, the crossings come earlier.</li>
             <li><b>Qubit count is necessary but not sufficient.</b> See the table above. Error rates and sustained run time are much further from what an attack needs than qubit count is.</li>
             <li><b>Headline counts can overstate.</b> Some demos (such as 48 logical qubits) keep only runs where no error was detected and discard the rest. That shows the code works, but an attack cannot discard runs, so those counts are not used as the base. Quantinuum's 8-qubit result does not state whether any runs were discarded; Google's single logical qubit (2024) is the strictest confirmed case.</li>
             <li><b>Definitions differ.</b> Vendors count logical qubits differently: detected versus corrected errors, and different code distances. IBM's Blue Jay page says "qubits" without specifying logical.</li>
