@@ -6,10 +6,10 @@
   "standard": "ML-KEM (FIPS 203, Aug 2024)",
   "protocol": "RFC 10024 hybrid, Aug 2026",
   "products": "On by default: Chrome/Edge 131+, Firefox 132+, Safari 26, OpenSSL 3.5, Go 1.24, Node 24, rustls, NGINX/Caddy",
-  "deployment": "71% of human HTTPS requests to Cloudflare (Oct 2026), up from 52% in Dec 2025",
+  "deployment": "~73% of human HTTPS connections to Cloudflare (Dec 2026), up from ~60% at the start of 2026",
   "status": "Ready",
   "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/",
-  "url2": "https://radar.cloudflare.com/post-quantum"
+  "url2": "https://blog.cloudflare.com/radar-2026-year-in-review/"
  },
  {
   "key": "pki",
@@ -88,7 +88,7 @@
   "use_case": "Hardware key storage (HSMs)",
   "protects": "Both",
   "standard": "ML-KEM, ML-DSA, SLH-DSA",
-  "protocol": "\u2014",
+  "protocol": "—",
   "products": "Entrust nShield: algorithms CAVP-validated (Sep 2025); FIPS 140-3 module validation pending",
   "deployment": "Not measured",
   "status": "Partial",

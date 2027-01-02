@@ -25,7 +25,7 @@
   "measure": "Physical qubits needed",
   "value": 1000000,
   "as_of": "2025-05",
-  "detail": "<1M noisy qubits, <1 week; 0.1% gate error, 1 \u00b5s cycle",
+  "detail": "<1M noisy qubits, <1 week; 0.1% gate error, 1 µs cycle",
   "source": "Gidney, arXiv 2505.15917",
   "url": "https://arxiv.org/abs/2505.15917"
  },
@@ -33,10 +33,10 @@
   "id": "rsa2048_logical",
   "target": "RSA-2048",
   "measure": "Logical qubits needed",
-  "value": 1399,
-  "as_of": "2025-05",
-  "detail": "1,399 logical qubits (Table 5; up to ~1,537 with overhead), ~6.5 billion Toffoli gates, under 1 week",
-  "source": "Gidney, arXiv 2505.15917",
-  "url": "https://arxiv.org/pdf/2505.15917"
+  "value": 1388,
+  "as_of": "2026-12",
+  "detail": "1,388 logical qubits, ~5.5 billion Toffoli gates (preprint, not peer reviewed). Counted the same way, Gidney 2025 needs 1,432, so the like-for-like saving is ~44 qubits; a slower variant needs 1,200",
+  "source": "Alice & Bob with Joux, arXiv 2612.28634",
+  "url": "https://arxiv.org/abs/2612.28634"
  }
 ]

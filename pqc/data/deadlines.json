@@ -1,5 +1,19 @@
 [
  {
+  "key": "n1",
+  "year": 2026,
+  "authority": "US joint statement (NSA, CISA, NIST, ONCD, ODNI)",
+  "milestone": "Immediate mitigation for DSA, deprecated Diffie-Hellman groups (e.g. IKE 22-24) and pairing-based crypto; quick move off P-256, Ed25519 and other curves below P-384 (30 Dec)",
+  "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+ },
+ {
+  "key": "n2",
+  "year": 2026,
+  "authority": "NIST transition schedule",
+  "milestone": "Now: curves below 384 bits (P-256, Ed25519) deprecated; DSA signing and FIPS 186-type Diffie-Hellman disallowed (30 Dec)",
+  "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+ },
+ {
   "key": "d1",
   "year": 2027,
   "authority": "NSA CNSA 2.0",
@@ -7,11 +21,25 @@
   "url": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF"
  },
  {
+  "key": "n3",
+  "year": 2027,
+  "authority": "NIST transition schedule",
+  "milestone": "Curves below 384 bits disallowed for signing and new key exchange after 31 Dec",
+  "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+ },
+ {
   "key": "d2",
   "year": 2028,
   "authority": "UK NCSC",
   "milestone": "Discovery done and migration plan in place",
   "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+ },
+ {
+  "key": "n4",
+  "year": 2029,
+  "authority": "NIST transition schedule",
+  "milestone": "RSA-2048+, P-384/P-521 and safe-prime Diffie-Hellman deprecated from 1 Jan (was after 2030)",
+  "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
  },
  {
   "key": "d11",
@@ -26,13 +54,6 @@
   "authority": "US EO 14412",
   "milestone": "High-value federal systems: PQ key exchange (31 Dec); contractors follow FIPS incl. PQC",
   "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
- },
- {
-  "key": "d4",
-  "year": 2030,
-  "authority": "NIST IR 8547",
-  "milestone": "RSA and ECC deprecated after 2030",
-  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
  },
  {
   "key": "d5",
@@ -56,17 +77,17 @@
   "url": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF"
  },
  {
+  "key": "n5",
+  "year": 2033,
+  "authority": "NIST transition schedule",
+  "milestone": "All quantum-vulnerable public-key algorithms disallowed from 1 Jan (was after 2035)",
+  "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+ },
+ {
   "key": "d10",
   "year": 2035,
   "authority": "UK NCSC",
   "milestone": "Full migration complete",
   "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
- },
- {
-  "key": "d9",
-  "year": 2035,
-  "authority": "NIST IR 8547",
-  "milestone": "RSA and ECC disallowed (31 Dec)",
-  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
  }
 ]

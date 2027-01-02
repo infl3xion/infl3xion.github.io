@@ -2,7 +2,7 @@
  {
   "key": "logical",
   "dimension": "Logical (error-corrected) qubits",
-  "needed": "~1,200 (ECC-256) \u00b7 1,399 (RSA-2048)",
+  "needed": "~1,200 (ECC-256) \u00b7 1,388 (RSA-2048)",
   "best": "8, with real-time decoding and a full logical gate set (distance 3). Strictest case, below threshold with no discarded runs: 1",
   "who": "Quantinuum, Dec 2026; Google, Aug 2024",
   "gap": "~150\u2013175\u00d7 short",
@@ -38,7 +38,7 @@
  {
   "key": "logical_error",
   "dimension": "Logical error rate",
-  "needed": "Below ~1 in 100 million per operation (ECC, ~90M gates) to ~1 in 6.5 billion (RSA)",
+  "needed": "Below ~1 in 100 million per operation (ECC, ~90M gates) to ~1 in 5.5 billion (RSA)",
   "best": "~5 errors per million operations (99.9995%)",
   "who": "Quantinuum Helios, Oct 2026",
   "gap": "~500\u00d7 (ECC) to ~30,000\u00d7 (RSA) short (derived)",
