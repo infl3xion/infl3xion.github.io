@@ -254,5 +254,29 @@
   "milestone": "RSA-2048 estimate: 1,388 logical qubits",
   "detail": "Alice & Bob with Joux, preprint, 17 Dec 2026",
   "url": "https://arxiv.org/abs/2612.28634"
+ },
+ {
+  "key": "m36",
+  "date": "2026-12",
+  "lane": "Standards & policy",
+  "milestone": "US agencies: AI finds pose no immediate threat, upgrade now",
+  "detail": "ONCD, NSA, CISA statement, 2 Dec 2026",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+ },
+ {
+  "key": "m37",
+  "date": "2026-12",
+  "lane": "Attack cost",
+  "milestone": "Anthropic and OpenAI report AI-found weaknesses in deployed crypto maths",
+  "detail": "Methods withheld; not an immediate threat; PQC unaffected (5 Dec 2026)",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+ },
+ {
+  "key": "m38",
+  "date": "2026-12",
+  "lane": "Standards & policy",
+  "milestone": "NIST deprecates P-256/Ed25519 now; all quantum-vulnerable crypto disallowed from 2033",
+  "detail": "Supersedes IR 8547 dates (2030/2035); 30 Dec 2026",
+  "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
  }
 ]

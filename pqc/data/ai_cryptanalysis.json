@@ -52,13 +52,24 @@
   "url2": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat"
  },
  {
-  "key": "rsa_ai",
-  "area": "AI breaking RSA, ECC or AES mathematically",
-  "shown": "No published evidence. A Dec 2026 rumour that an AI lab had broken RSA-2048 did not match the disclosed research, which did not involve RSA.",
+  "key": "lab_findings",
+  "area": "AI-found weaknesses in deployed public-key maths",
+  "shown": "Anthropic and OpenAI separately report that unreleased models found weaknesses \"in the underlying mathematics\" of some cryptography in use today. Methods and algorithms not published. The US government then named DSA, deprecated Diffie-Hellman groups, pairing-based crypto and elliptic curves below P-384 (P-256, Ed25519) as most at risk, and NIST brought its deadlines forward.",
+  "status": "Reported, not independently verified",
+  "breaks_math": "Weakened, per the labs and US government; \"not an immediate threat\". No outside cryptographer can check it yet",
+  "date": "2026-12",
+  "source": "Anthropic/OpenAI, 5 Dec 2026; US joint statement, 30 Dec 2026",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "url2": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+ },
+ {
+  "key": "rsa_aes",
+  "area": "AI breaking RSA or AES",
+  "shown": "No public evidence. The agencies did not list RSA or AES among the algorithms at risk.",
   "status": "No evidence",
   "breaks_math": "No evidence",
   "date": "2026-12",
-  "source": "SecurityWeek, Dec 2026",
-  "url": "https://securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc"
+  "source": "US joint statement, 30 Dec 2026",
+  "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
  }
 ]

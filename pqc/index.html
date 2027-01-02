@@ -69,7 +69,7 @@ a{color:inherit}
 <div class="qd">
   <header id="top">
     <h1>Quantum threat tracker</h1>
-    <p class="qd-sub" data-read lang="en">Two questions: how close is quantum hardware to a machine that can break today's public-key encryption (RSA and elliptic curve), and how much real defence is in place? Data checked 1 Jan 2027.</p>
+    <p class="qd-sub" data-read lang="en">Two questions: how close is quantum hardware to a machine that can break today's public-key encryption (RSA and elliptic curve), and how much real defence is in place? Data checked 2 Jan 2027.</p>
   </header>
 
   <section id="answers" class="qd-grid2">
@@ -79,7 +79,7 @@ a{color:inherit}
     </div>
     <div class="qd-card qd-answer" id="answer-defence" data-embeddable>
       <h3>2. Defence: encryption is well under way, authentication is not</h3>
-      <p data-read lang="en">Post-quantum key exchange is standardised and on by default in current browsers, TLS libraries, SSH and major messaging apps. That protects traffic against harvest-now, decrypt-later. Signatures and certificates lag: no browser trusts post-quantum website certificates yet, and VPN and email standards are only just arriving. Enterprise and internal systems are largely unmeasured.</p>
+      <p data-read lang="en">Post-quantum key exchange is standardised and on by default in current browsers, TLS libraries, SSH and major messaging apps. That protects traffic against harvest-now, decrypt-later. Signatures and certificates lag: no browser trusts post-quantum website certificates yet, and VPN and email standards are only just arriving. In Dec 2026 the US brought deadlines forward after AI-found weaknesses: P-256 and Ed25519 are deprecated now and disallowed after 2027, and all quantum-vulnerable public-key crypto from 2033. Hybrid key exchange stays protected by its ML-KEM half, but classical-only signatures on these curves need replacing sooner. Enterprise and internal systems are largely unmeasured.</p>
     </div>
   </section>
 
@@ -130,7 +130,7 @@ a{color:inherit}
 
       <div class="qd-card" id="at-risk" data-embeddable>
         <h3>Which encryption would a future code-breaking quantum computer break?</h3>
-        <p data-read lang="en"><b>None of these is broken today.</b> They are safe for now only because no such machine exists yet. Traffic recorded today could be decrypted once one does ("harvest now, decrypt later"). Post-quantum replacements (ML-KEM, ML-DSA) remove that exposure, but only where they are deployed; see the defence section below.</p>
+        <p data-read lang="en"><b>None of these is broken by a quantum computer today</b>, because no such machine exists yet. Separately, in Dec 2026 the US government said AI-found mathematics has weakened some of them (DSA, older Diffie-Hellman groups, and elliptic curves below P-384 such as P-256 and Ed25519), though not as an immediate threat; see the AI caveat below. Traffic recorded today could be decrypted once one does ("harvest now, decrypt later"). Post-quantum replacements (ML-KEM, ML-DSA) remove that exposure, but only where they are deployed; see the defence section below.</p>
         <p class="qd-muted">Shor's algorithm would break all common public-key methods; bigger keys only raise the qubit count modestly. Grover's algorithm gives at most a square-root speed-up against symmetric encryption and hashes, so those stay safe at 128-bit security or above.</p>
         <div class="qd-tablewrap">
           <table data-source="at_risk" data-row-key="key">
@@ -142,7 +142,7 @@ a{color:inherit}
 
       <div class="qd-card" id="ai-cryptanalysis" data-embeddable>
         <h3>Caveat: can AI weaken encryption without a quantum computer?</h3>
-        <p data-read lang="en">Yes, but so far through the edges, not the maths. AI is already proven at finding bugs in crypto software and at reading secrets leaked by hardware. There is no published evidence that AI has broken the mathematics of RSA, ECC or AES. The one AI-found attack on PQC maths (Nov 2026) is theoretical and far too costly to run. Evidence here is thin and fast-moving, so treat this as a watch item.</p>
+        <p data-read lang="en">Yes, and as of Dec 2026 possibly the maths too. AI is proven at finding bugs in crypto software and at reading secrets leaked by hardware. In Dec 2026 Anthropic and OpenAI reported that their models found weaknesses in the mathematics of some deployed public-key crypto, and the US government responded by naming DSA, older Diffie-Hellman groups, pairing-based crypto and elliptic curves below P-384 (including P-256 and Ed25519) for fast replacement. Both said it is not an immediate threat. The methods are unpublished, so no independent cryptographer has verified them. RSA, AES and the NIST post-quantum standards were not named.</p>
         <div class="qd-tablewrap">
           <table data-source="ai_cryptanalysis" data-row-key="key">
             <thead><tr><th data-field="area">Area</th><th data-field="shown">What has been shown</th><th data-field="status">Status</th><th data-field="breaks_math">Breaks the maths?</th><th data-field="source">Source</th></tr></thead>

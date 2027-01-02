@@ -5,7 +5,7 @@
   "used_for": "TLS key exchange, signatures, SSH, messaging, cryptocurrencies",
   "attack": "Shor",
   "logical_needed": 1200,
-  "verdict": "Would be broken by a CRQC; the easiest target",
+  "verdict": "Would be broken by a CRQC; the easiest target. Also flagged by the US government (Dec 2026) as weakened by AI-found maths: NIST deprecated P-256 and Ed25519 now, disallowed after 2027",
   "source": "Google, Mar 2026",
   "url": "https://arxiv.org/abs/2603.28846"
  },
@@ -55,9 +55,19 @@
   "used_for": "Older TLS, IPsec/VPN key exchange",
   "attack": "Shor",
   "logical_needed": null,
-  "verdict": "Would be broken; NIST lists it as quantum-vulnerable (no separate estimate tracked here)",
-  "source": "NIST IR 8547, Oct 2026",
-  "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+  "verdict": "Would be broken. Deprecated groups (e.g. IKE 22-24) also need immediate mitigation per the US government (Dec 2026); safe-prime groups of 2048+ bits deprecated from 2029",
+  "source": "US joint statement / NIST, Dec 2026",
+  "url": "https://csrc.nist.gov/projects/crypto-transitions/timelines"
+ },
+ {
+  "key": "dsa",
+  "algorithm": "DSA (and pairing-based crypto)",
+  "used_for": "Older signatures; some identity and blockchain schemes",
+  "attack": "Shor",
+  "logical_needed": null,
+  "verdict": "Would be broken by a CRQC. Also flagged for immediate mitigation (Dec 2026) because of AI-found maths; NIST now disallows DSA signing",
+  "source": "US joint statement, Dec 2026",
+  "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
  },
  {
   "key": "aes",

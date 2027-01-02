@@ -135,7 +135,7 @@ document.querySelectorAll('#context').forEach((d) => d.addEventListener('toggle'
     });
   });
 
-  const aiClass = {'Demonstrated': 'warn', 'No evidence': 'ok'};
+  const aiClass = {'Demonstrated': 'warn', 'No evidence': 'ok', 'Reported, not independently verified': 'bad'};
   dash.draw('aiRows', (tb) => {
     const s = dash.data('ai_cryptanalysis');
     tb.replaceChildren();
